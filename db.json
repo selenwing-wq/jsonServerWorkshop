@@ -1,0 +1,196 @@
+{
+    "videojuegos": [
+        {
+            "id": 1,
+            "nombre": "GTA6",
+            "plataforma": "play5",
+            "genero": "terror",
+            "precio": "4000",
+            "desarrollador": "rockstar"
+        },
+        {
+            "id": 2,
+            "nombre": "God of War Ragnarok",
+            "plataforma": "play5",
+            "genero": "accion",
+            "precio": "280",
+            "desarrollador": "santa monica studio"
+        },
+        {
+            "id": 3,
+            "nombre": "Halo Infinite",
+            "plataforma": "xbox series x",
+            "genero": "shooter",
+            "precio": "220",
+            "desarrollador": "343 industries"
+        },
+        {
+            "id": 4,
+            "nombre": "Zelda Tears of the Kingdom",
+            "plataforma": "nintendo switch",
+            "genero": "aventura",
+            "precio": "260",
+            "desarrollador": "nintendo"
+        },
+        {
+            "id": 5,
+            "nombre": "Cyberpunk 2077",
+            "plataforma": "pc",
+            "genero": "rpg",
+            "precio": "190",
+            "desarrollador": "cd projekt red"
+        },
+        {
+            "id": 6,
+            "nombre": "Resident Evil 4",
+            "plataforma": "play5",
+            "genero": "terror",
+            "precio": "210",
+            "desarrollador": "capcom"
+        },
+        {
+            "id": 7,
+            "nombre": "Forza Horizon 5",
+            "plataforma": "xbox series x",
+            "genero": "carreras",
+            "precio": "230",
+            "desarrollador": "playground games"
+        },
+        {
+            "id": 8,
+            "nombre": "Super Mario Odyssey",
+            "plataforma": "nintendo switch",
+            "genero": "plataformas",
+            "precio": "200",
+            "desarrollador": "nintendo"
+        },
+        {
+            "id": 9,
+            "nombre": "Elden Ring",
+            "plataforma": "pc",
+            "genero": "rpg",
+            "precio": "240",
+            "desarrollador": "fromsoftware"
+        },
+        {
+            "id": 10,
+            "nombre": "The Last of Us Part I",
+            "plataforma": "play5",
+            "genero": "accion",
+            "precio": "250",
+            "desarrollador": "naughty dog"
+        },
+        {
+            "id": 11,
+            "nombre": "Gears 5",
+            "plataforma": "xbox series x",
+            "genero": "shooter",
+            "precio": "150",
+            "desarrollador": "the coalition"
+        },
+        {
+            "id": 12,
+            "nombre": "Metroid Dread",
+            "plataforma": "nintendo switch",
+            "genero": "aventura",
+            "precio": "210",
+            "desarrollador": "mercury steam"
+        },
+        {
+            "id": 13,
+            "nombre": "Baldur's Gate 3",
+            "plataforma": "pc",
+            "genero": "rpg",
+            "precio": "250",
+            "desarrollador": "larian studios"
+        },
+        {
+            "id": 14,
+            "nombre": "Silent Hill 2",
+            "plataforma": "play5",
+            "genero": "terror",
+            "precio": "270",
+            "desarrollador": "bloober team"
+        },
+        {
+            "id": 15,
+            "nombre": "Starfield",
+            "plataforma": "xbox series x",
+            "genero": "ciencia ficcion",
+            "precio": "260",
+            "desarrollador": "bethesda"
+        },
+        {
+            "id": 16,
+            "nombre": "Mario Kart 8 Deluxe",
+            "plataforma": "nintendo switch",
+            "genero": "carreras",
+            "precio": "220",
+            "desarrollador": "nintendo"
+        },
+        {
+            "id": 17,
+            "nombre": "Counter-Strike 2",
+            "plataforma": "pc",
+            "genero": "shooter",
+            "precio": "0",
+            "desarrollador": "valve"
+        },
+        {
+            "id": 18,
+            "nombre": "Spider-Man 2",
+            "plataforma": "play5",
+            "genero": "accion",
+            "precio": "280",
+            "desarrollador": "insomniac games"
+        },
+        {
+            "id": 19,
+            "nombre": "Alan Wake 2",
+            "plataforma": "pc",
+            "genero": "terror",
+            "precio": "210",
+            "desarrollador": "remedy entertainment"
+        },
+        {
+            "id": 20,
+            "nombre": "Hollow Knight",
+            "plataforma": "nintendo switch",
+            "genero": "metroidvania",
+            "precio": "80",
+            "desarrollador": "team cherry"
+        }
+    ],
+    "consolas": [
+        {
+            "id": "1",
+            "nombre": "play5",
+            "almacenamiento": "200",
+            "generacion": "9"
+        },
+        {
+            "id": "2",
+            "nombre": "xbox series x",
+            "almacenamiento": "1000",
+            "generacion": "9"
+        },
+        {
+            "id": "3",
+            "nombre": "nintendo switch",
+            "almacenamiento": "64",
+            "generacion": "8"
+        },
+        {
+            "id": "4",
+            "nombre": "play4",
+            "almacenamiento": "500",
+            "generacion": "8"
+        },
+        {
+            "id": "5",
+            "nombre": "xbox one",
+            "almacenamiento": "500",
+            "generacion": "8"
+        }
+    ]
+}
